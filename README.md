@@ -28,3 +28,11 @@ docker run --rm iamnazzal/wilks-ipf-calculator --sex male --bw 83 --total 600
 
 ## License
 MIT
+
+## Published Distributions
+
+- **Go Module:** [pkg.go.dev/github.com/nbkdevs/wilks-ipf-calculator](https://pkg.go.dev/github.com/nbkdevs/wilks-ipf-calculator)
+- **Docker Hub:** [iamnazzal/wilks-ipf-calculator](https://hub.docker.com/r/iamnazzal/wilks-ipf-calculator)
+- **Editor Extensions:** [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=nbkdevs.wilks-ipf-calculator) · [Open VSX](https://open-vsx.org/extension/nbkdevs/wilks-ipf-calculator)
+- **Release Mirror:** [SourceForge](https://sourceforge.net/projects/ipf-gl-wilks-calculator/)
+- **Parent Suite:** [DOTS Calculator](https://github.com/nbkdevs/dots-calculator)
