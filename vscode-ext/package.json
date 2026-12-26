@@ -1,0 +1,36 @@
+{
+  "name": "wilks-ipf-calculator",
+  "displayName": "Wilks & IPF GL Points Calculator",
+  "description": "Calculate powerlifting Wilks, Wilks2, and IPF GL Points right inside VS Code.",
+  "version": "1.0.0",
+  "publisher": "nbkdevs",
+  "license": "MIT",
+  "homepage": "https://dotscalculator.com/wilks-calculator",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nbkdevs/wilks-ipf-calculator.git"
+  },
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "keywords": [
+    "powerlifting",
+    "wilks",
+    "wilks2",
+    "ipf-gl",
+    "calculator"
+  ],
+  "activationEvents": [],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "wilksIpf.calculate",
+        "title": "Wilks & IPF GL: Calculate Score"
+      }
+    ]
+  }
+}
